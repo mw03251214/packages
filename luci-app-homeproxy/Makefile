@@ -22,7 +22,7 @@ LUCI_DEPENDS:= \
 	+ucode-mod-digest \
 	+ucode-mod-math \
 	+ucode-mod-uloop
-LUCI_EXTRA_DEPENDS:=sing-box (>=1.15.0_beta1-r1)
+LUCI_EXTRA_DEPENDS:=sing-box (>=1.12.25-r1)
 LUCI_PKGARCH:=all
 
 define Package/$(PKG_NAME)/conffiles
