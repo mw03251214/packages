@@ -15,7 +15,7 @@ LUCI_DEPENDS:= \
 	+curl \
 	+unzip \
 	+ucode-mod-digest
-LUCI_EXTRA_DEPENDS:=sing-box (>=1.14.0_alpha1)
+LUCI_EXTRA_DEPENDS:=sing-box (>=1.12.25-r1)
 
 PKG_NAME:=luci-app-homeproxy
 PKG_VERSION:=20260717
